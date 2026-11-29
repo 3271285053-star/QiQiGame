@@ -1,0 +1,32 @@
+Unity 2022.3.62f3c1 | Direct3D11
+Scene opened. Whitebox and original sample enabled in Build Settings.
+ExitingEditMode
+EnteredPlayMode
+Spawn_Left: (-8.00, 0.00, 2.80)
+Path_Approach: (-5.30, 0.00, 0.60)
+Path_BendIn: (-2.60, 0.00, -1.60)
+Path_Bend: (-0.50, 0.00, -2.10)
+Path_BendOut: (2.40, 0.00, -1.50)
+Path_Final: (5.80, 0.00, -0.35)
+Core_WingTip: (8.00, 0.00, 0.15)
+Camera position=(0.00, 16.96, -10.35) euler=(58.0, 0.0, 0.0) orthoSize=6.2
+debug.png 1280x720, RGB sum range 105..725
+Five layer handlers exercised independently; F2/F3 geometry and F5 visibility checked. Camera renders capture world layers, not IMGUI labels.
+default.png 1280x720, RGB sum range 105..725
+clean.png 1280x720, RGB sum range 105..725
+top.png 1280x720, RGB sum range 102..736
+top 1280x720 (left,top): Spawn_Left 175,212
+top 1280x720 (left,top): Path_Approach 332,340
+top 1280x720 (left,top): Path_BendIn 489,467
+top 1280x720 (left,top): Path_Bend 611,496
+top 1280x720 (left,top): Path_BendOut 779,462
+top 1280x720 (left,top): Path_Final 977,395
+top 1280x720 (left,top): Core_WingTip 1105,366
+ExitingPlayMode
+EnteredEditMode
+ExitingEditMode
+EnteredPlayMode
+Second Play Mode entry restored default layer and proxy states.
+ExitingPlayMode
+EnteredEditMode
+PASS: two Play Mode entries and exits; no logged error/assert/exception during verification.
