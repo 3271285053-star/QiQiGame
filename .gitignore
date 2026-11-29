@@ -1,0 +1,64 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset meta files must be committed
+!/[Aa]ssets/**/*.meta
+
+# IDE-generated solution and project files
+/[Ee]xported[Oo]bj/
+/.vs/
+/.idea/
+/.vscode/
+/.consulo/
+/.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.sln.DotSettings.user
+*.suo
+*.user
+*.userprefs
+*.DotSettings.user
+
+# Unity temporary and crash files
+*.tmp
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+
+# Build output
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Packed Addressables
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# Temporary Android StreamingAssets generated for Addressables
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
