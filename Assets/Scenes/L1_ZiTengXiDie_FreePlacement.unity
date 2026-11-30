@@ -852,6 +852,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1733376747}
   - component: {fileID: 1733376746}
+  - component: {fileID: 1733376748}
   m_Layer: 0
   m_Name: L1_ZiTengXiDie_FreePlacement
   m_TagString: Untagged
@@ -904,6 +905,28 @@ Transform:
   - {fileID: 2076302926}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1733376748
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1733376745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 477ef56b8a12a1e439267b60d8c8026f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  shell: {fileID: 1898885679}
+  coral: {fileID: 1565662136}
+  hammer: {fileID: 1855363856}
+  apprentice: {fileID: 532313006}
+  corePrefab: {fileID: 1715010733869144920, guid: c57a1eb488f92034492ca4deaed6c48c,
+    type: 3}
+  pearl: {fileID: 2100000, guid: 47309edcfbe42494b86a0fe73c86c58f, type: 2}
+  jade: {fileID: 2100000, guid: a2dd3dd87e201824dad6d04081245b18, type: 2}
+  rose: {fileID: 2100000, guid: befb4f3740f5f934ea4b4b689bd2d6e6, type: 2}
+  ink: {fileID: 2100000, guid: 6119e5158858f2e49b875e57ca4ed357, type: 2}
 --- !u!1001 &1855363855
 PrefabInstance:
   m_ObjectHideFlags: 0

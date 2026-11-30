@@ -16,6 +16,19 @@ namespace QiQiGame.Whitebox
         private Vector3 pointerOffset;
 
         public bool GridVisible => grid && grid.activeSelf;
+        public bool DragEnabled { get; set; } = true;
+        public Rect PlayArea => playArea;
+        public Camera SceneCamera => sceneCamera;
+
+        public bool TryGetEmptyGround(Vector2 screenPosition, out Vector3 point)
+        {
+            point = default;
+            if (!sceneCamera) return false;
+            Ray ray = sceneCamera.ScreenPointToRay(screenPosition);
+            if (!Ground.Raycast(ray, out float distance) || Pick(ray)) return false;
+            point = ray.GetPoint(distance);
+            return playArea.Contains(new Vector2(point.x, point.z));
+        }
 
         public void SetGridVisible(bool visible)
         {
@@ -31,7 +44,7 @@ namespace QiQiGame.Whitebox
         private void Update()
         {
             if (Input.GetKeyDown(KeyCode.F3)) SetGridVisible(!GridVisible);
-            if (!sceneCamera || !Input.GetMouseButton(0)) { dragged = null; return; }
+            if (!DragEnabled || !sceneCamera || !Input.GetMouseButton(0)) { dragged = null; return; }
             Ray ray = sceneCamera.ScreenPointToRay(Input.mousePosition);
             if (!Ground.Raycast(ray, out float distance)) return;
             Vector3 point = ray.GetPoint(distance);
