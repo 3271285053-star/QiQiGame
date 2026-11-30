@@ -11,4 +11,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/L1_ZiTengXiDie_Whitebox.unity
     guid: b593ba1890cb07a41a52b3a521105388
+  - enabled: 1
+    path: Assets/Scenes/L1_ZiTengXiDie_FreePlacement.unity
+    guid: cded77e01f588fb40ba2812381970b95
   m_configObjects: {}
